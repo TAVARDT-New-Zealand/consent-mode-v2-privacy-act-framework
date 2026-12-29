@@ -10,7 +10,7 @@
 * **IPP 1 & IPP 3 (Purpose & Transparency):** Disclose cookie/identifier collection purposes before non-essential tags execute.
 * **IPP 4 & Default Consent Posture:** Enforce `denied` defaults for `ad_storage`, `ad_user_data`, `ad_personalization`, and `analytics_storage` prior to user choice.
 * **IPP 10 & IPP 11 (Limits on Use & Disclosure):** Enable `ads_data_redaction` and block unconsented third-party pixels via `data-tavardt-consent`.
-* **IPP 12 (Cross-Border Disclosure):** Ensure overseas ad-tech disclosures rely on comparable safeguards or explicit user authorization.
+* **IPP 12 (Cross-Border Disclosure):** Ensure overseas ad-tech disclosures rely on comparable safeguards or explicit user authorisation.
 
 ---
 
@@ -23,6 +23,6 @@ Validate your tag governance using TAVARDT diagnostics:
 
 ---
 
-## Specialized Advisory
+## Specialised Advisory
 
 For tag auditing and Privacy Act 2020 (OPC) compliance in New Zealand, contact **[TAVARDT](https://ag.tavardt.com/nz/contact/)**.

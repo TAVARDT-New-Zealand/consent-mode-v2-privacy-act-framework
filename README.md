@@ -13,6 +13,11 @@
 
 New Zealand Privacy Act 2020 (Information Privacy Principles: IPPs 1-13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
+## Local Regulatory Requirements
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
+
 ***
 
 ## 1. Audit your site in 5 seconds (CLI)
