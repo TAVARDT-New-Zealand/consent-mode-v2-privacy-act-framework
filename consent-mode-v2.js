@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & NZ Privacy Act 2020 (IPPs) Framework | TAVARDT New Zealand
- * Technical Standard: New Zealand Privacy Act 2020 (Information Privacy Principles — IPPs 1–13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment
- * Engineered by TAVARDT (https://ag.tavardt.com/nz/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);

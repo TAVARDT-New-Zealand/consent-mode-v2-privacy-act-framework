@@ -1,7 +1,7 @@
 # New Zealand Privacy Act 2020 (IPPs) & Tag Governance Checklist
 
-**Regulatory Framework:** New Zealand Privacy Act 2020 (Information Privacy Principles — IPPs 1–13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment  
-**Maintained by:** [TAVARDT New Zealand](https://ag.tavardt.com/nz/)
+**Regulatory Framework:** New Zealand Privacy Act 2020 (Information Privacy Principles: IPPs 1-13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment  
+**Maintained by:** [TAVARDT](https://ag.tavardt.com/nz/)
 
 ---
 
@@ -19,10 +19,10 @@
 Validate your tag governance using TAVARDT diagnostics:
 
 * [Consent Mode v2 & NZ Privacy Act 2020 (IPPs) Validator](https://tools.tavardt.com/nz/consent-mode-v2-checker/)
-* [TAVARDT New Zealand Diagnostic Portal](https://tools.tavardt.com/nz/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/nz/)
 
 ---
 
 ## Specialized Advisory
 
-For tag auditing and Privacy Act 2020 (OPC) compliance in New Zealand, contact **[TAVARDT New Zealand](https://ag.tavardt.com/nz/contact/)**.
+For tag auditing and Privacy Act 2020 (OPC) compliance in New Zealand, contact **[TAVARDT](https://ag.tavardt.com/nz/contact/)**.

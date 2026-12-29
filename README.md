@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-New Zealand Privacy Act 2020 (Information Privacy Principles — IPPs 1–13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+New Zealand Privacy Act 2020 (Information Privacy Principles: IPPs 1-13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-nz/consent-mode-v2-framework https://ag.tavardt.com/nz/
 
 ```text
 ==============================================================
-  TAVARDT New Zealand — Consent Mode v2 & NZ Privacy Act 2020 (IPPs) Auditor
+  TAVARDT: Consent Mode v2 & NZ Privacy Act 2020 (IPPs) Auditor
 ==============================================================
   Target:  https://ag.tavardt.com/nz/
   Score:   [####################] 100/100 (Grade A+)
