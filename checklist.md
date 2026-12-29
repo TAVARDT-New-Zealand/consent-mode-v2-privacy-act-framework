@@ -1,31 +1,28 @@
-# New Zealand Privacy Principles & Tag Governance Checklist
+# New Zealand Privacy Act 2020 (IPPs) & Tag Governance Checklist
 
-**Marco Regulatório:** New Zealand Privacy Act 2020 (IPPs) & CERT NZ  
-**Mantido por:** [TAVARDT New Zealand](https://ag.tavardt.com/nz/)  
-
----
-
-## Verificações Técnicas Obrigatórias
-
-* **IPP 1 & IPP 3 Compliance:** Collect personal metadata strictly for lawful and transparent business purposes.
-* **Default Consent State:** Ensure storage parameters default to 'denied' prior to user interaction.
-* **Cross-Border Transmission Controls:** Audit telemetry to ensure data disclosures adhere to IPP 12 safeguards.
-* **GTM Trigger Sequencing:** Configure marketing tags to fire strictly following affirmative consent signals.
+**Regulatory Framework:** New Zealand Privacy Act 2020 (Information Privacy Principles — IPPs 1–13), Office of the Privacy Commissioner (OPC) guidance, and NCSC-NZ security alignment  
+**Maintained by:** [TAVARDT New Zealand](https://ag.tavardt.com/nz/)
 
 ---
 
-## Online Technical Tools
+## Mandatory Technical & Legal Controls
 
-Valide a implementação das suas etiquetas utilizando a suíte de diagnósticos da TAVARDT:
-
-* [Consent Mode v2 & Privacy Act Validator](https://tools.tavardt.com/nz/consent-mode-v2-checker/)
-* [HTTP Security Headers Checker](https://tools.tavardt.com/nz/security-headers-check/)
-* [DMARC & Anti-Spoofing Verifier](https://tools.tavardt.com/nz/dmarc-checker/)
-* [Exposed Credentials & Secret Scanner](https://tools.tavardt.com/nz/exposed-files-scanner/)
-* [Full New Zealand Diagnostic Portal](https://tools.tavardt.com/nz/)
+* **IPP 1 & IPP 3 (Purpose & Transparency):** Disclose cookie/identifier collection purposes before non-essential tags execute.
+* **IPP 4 & Default Consent Posture:** Enforce `denied` defaults for `ad_storage`, `ad_user_data`, `ad_personalization`, and `analytics_storage` prior to user choice.
+* **IPP 10 & IPP 11 (Limits on Use & Disclosure):** Enable `ads_data_redaction` and block unconsented third-party pixels via `data-tavardt-consent`.
+* **IPP 12 (Cross-Border Disclosure):** Ensure overseas ad-tech disclosures rely on comparable safeguards or explicit user authorization.
 
 ---
 
-## Consultoria Especializada
+## Online Diagnostic Tools
 
-For tag governance, conversion optimization, and New Zealand Privacy Act alignment, contact **[TAVARDT New Zealand](https://ag.tavardt.com/nz/contact/)**.
+Validate your tag governance using TAVARDT diagnostics:
+
+* [Consent Mode v2 & NZ Privacy Act 2020 (IPPs) Validator](https://tools.tavardt.com/nz/consent-mode-v2-checker/)
+* [TAVARDT New Zealand Diagnostic Portal](https://tools.tavardt.com/nz/)
+
+---
+
+## Specialized Advisory
+
+For tag auditing and Privacy Act 2020 (OPC) compliance in New Zealand, contact **[TAVARDT New Zealand](https://ag.tavardt.com/nz/contact/)**.

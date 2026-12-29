@@ -1,7 +1,49 @@
 {
   "name": "@tavardt-nz/consent-mode-v2-framework",
-  "version": "1.0.0",
-  "description": "Google Consent Mode v2 implementation, tag sequencing, and Information Privacy Principles (NZ Privacy Act 2020) compliance framework.",
+  "version": "1.1.0",
+  "description": "Google Consent Mode v2 runtime, pre-consent script blocker, npx CLI auditor, and GitHub Action for NZ Privacy Act 2020 (IPPs) (New Zealand).",
+  "main": "consent-mode-v2.js",
+  "types": "index.d.ts",
+  "bin": {
+    "tavardt-consent-audit": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./consent-mode-v2.js",
+    "./auditor": "./lib/auditor.js"
+  },
+  "files": [
+    "consent-mode-v2.js",
+    "index.d.ts",
+    "bin/",
+    "lib/",
+    "action.yml",
+    "checklist.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "audit": "node bin/cli.js"
+  },
+  "keywords": [
+    "google-consent-mode-v2",
+    "consent-mode-v2",
+    "nz privacy act 2020 (ipps)",
+    "gtm",
+    "privacy",
+    "tavardt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TAVARDT-New-Zealand/consent-mode-v2-privacy-act-framework.git"
+  },
+  "homepage": "https://tools.tavardt.com/nz/consent-mode-v2-checker/",
+  "bugs": {
+    "url": "https://github.com/TAVARDT-New-Zealand/consent-mode-v2-privacy-act-framework/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "license": "MIT",
   "author": "TAVARDT New Zealand (https://ag.tavardt.com/nz/)"
 }
