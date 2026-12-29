@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Frequently Asked Questions (NZ Legal & Technical FAQ)
+
+### 1. How does default-denied Consent Mode v2 support the NZ Privacy Act 2020?
+
+Under IPP 1 to IPP 4, agencies must collect personal information lawfully, transparently, and only as necessary. Declaring `denied` defaults before GTM loads ensures identifiers are not collected before user notice and authorisation.
+
+### 2. Why is IPP 12 (Cross-Border Disclosure) relevant to analytics and ad pixels?
+
+IPP 12 restricts sending personal information outside New Zealand unless comparable safeguards apply or the individual authorises the disclosure. Blocking non-essential tags until opt-in and enabling `ads_data_redaction` reduces unconsented offshore data transfers.
+
+### 3. Does this runtime block third-party pixels like Meta or LinkedIn automatically?
+
+Only tags wrapped with `type="text/plain" data-tavardt-consent="marketing"` are deferred until `tavardtUpdateConsent({ marketing: true })` is called; native Google tags obey Consent Mode v2 signals directly.
+
+### 4. How do visitors withdraw consent under IPP 10 and IPP 11 limits?
+
+Calling `window.tavardtResetConsent()` clears persisted `localStorage` preferences, resets all non-essential Consent Mode v2 signals to `denied`, and dispatches `tavardt_consent_reset` to the `dataLayer`.
+
+### 5. How can teams audit a New Zealand site before deployment?
+
+Use `npx @tavardt-nz/consent-mode-v2-framework https://your-site.co.nz --strict` or the GitHub Action to catch tag-sequencing issues and exposed pixels automatically.
+
+***
+
 ## Useful Links
 
 * **Free Web Validator (Browser):** https://tools.tavardt.com/nz/consent-mode-v2-checker/
