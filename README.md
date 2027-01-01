@@ -169,4 +169,4 @@ Use `npx @tavardt-nz/consent-mode-v2-framework https://your-site.co.nz --strict`
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. All rights reserved.
